@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "sbdchd/squawk-action",
+    "synced_tag": "v2.2.0",
+    "synced_commit": "f972c01c35289cf7611464dae9a214bb84cce5e4",
+    "archived": false
+  }
+}
